@@ -10,6 +10,6 @@ You can [click here](https://www.amazon.com/dp/B075WTKVNB) to lean more about th
 
 Better still, if you are part of Amazon's "Kindle Club" (kindle unlimited) then you & yours can get the book for 'nada, as well.
 
-Finally, many like to note that a world-famous author once noted that "education is not the filling of a pail, but the lighting of a fire." Surely that also means that learning must also be a journey, not a destination? 
+Finally, many like to note that a world-famous author once noted that "education is not the filling of a pail, but the lighting of a fire." Surely this also means that learning must also be a journey... not a destination?  
 
 Enjoy the Journey!
